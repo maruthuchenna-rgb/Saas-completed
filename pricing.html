@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing — Stackly</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+   <a class="navbar-brand" href="index.html">
+      <img src="stackly_.webp" alt="stackly-logo" height="45px" width="auto" style="object-fit:contain;">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"><i class="fa-solid fa-bars"></i></button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link active" href="pricing.html">Pricing</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+        <button class="theme-toggle-btn"><i class="fa-solid fa-sun"></i></button>
+        <a href="login.html" class="nav-link mb-0">Login</a>
+        <a href="signup.html" class="btn btn-gradient btn-sm">Sign Up</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="hero position-relative d-flex align-items-center justify-content-center" style="min-height:50vh;overflow:hidden;padding-top:140px;padding-bottom:80px;">
+  <!-- Background Image -->
+  <img
+    src="assets/images/pricing_hero.webp"
+    alt="Stackly premium pricing background"
+    class="position-absolute w-100 h-100"
+    style="top:0;left:0;object-fit:cover;object-position:center;z-index:0;"
+    fetchpriority="high"
+  >
+  <!-- Premium multi-stop overlay: deep dark + brand tint -->
+  <div class="position-absolute w-100 h-100" style="top:0;left:0;z-index:1;background:linear-gradient(135deg,rgba(10,14,40,0.85) 0%,rgba(0,210,255,0.2) 50%,rgba(10,14,40,0.85) 100%);"></div>
+  <!-- Subtle top vignette -->
+  <div class="position-absolute w-100" style="top:0;left:0;height:120px;z-index:2;background:linear-gradient(to bottom,rgba(10,14,40,0.6),transparent);"></div>
+  <!-- Subtle bottom vignette -->
+  <div class="position-absolute w-100" style="bottom:0;left:0;height:120px;z-index:2;background:linear-gradient(to top,rgba(10,14,40,0.72),transparent);"></div>
+
+  <div class="container text-center position-relative" style="z-index:3;" data-aos="fade-up">
+    <span class="eyebrow">Pricing</span>
+    <h1 class="mb-3" style="text-shadow:0 4px 24px rgba(0,0,0,0.55);">Simple pricing that scales with you</h1>
+    <p class="lead mx-auto" style="text-shadow:0 2px 10px rgba(0,0,0,0.45);">No setup fees, no seat minimums. Start free, upgrade when you need to.</p>
+    <div class="pricing-toggle mt-3">
+      <span class="small">Monthly</span>
+      <div class="form-check form-switch mb-0"><input class="form-check-input" type="checkbox" role="switch" id="pricingSwitch"></div>
+      <span class="small">Yearly <span class="text-gradient fw-semibold">(save 20%)</span></span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-6 col-lg-4" data-aos="fade-up">
+        <div class="glass-card pricing-card">
+          <h5>Starter</h5>
+          <p class="small">For solo builders getting started.</p>
+          <div class="price-amount">$<span data-monthly="19" data-yearly="15">19</span><span class="price-period">/month</span></div>
+          <a href="404.html" class="btn btn-outline-glass w-100">Choose Starter</a>
+          <ul>
+            <li><i class="fa-solid fa-check"></i> 1 workspace</li>
+            <li><i class="fa-solid fa-check"></i> 5 team members</li>
+            <li><i class="fa-solid fa-check"></i> 10 integrations</li>
+            <li><i class="fa-solid fa-check"></i> 10GB storage</li>
+            <li><i class="fa-solid fa-check"></i> Email support</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card pricing-card popular">
+          <span class="badge-popular">Most Popular</span>
+          <h5>Professional</h5>
+          <p class="small">For growing teams that need scale.</p>
+          <div class="price-amount">$<span data-monthly="49" data-yearly="39">49</span><span class="price-period">/month</span></div>
+          <a href="404.html" class="btn btn-gradient w-100">Choose Professional</a>
+          <ul>
+            <li><i class="fa-solid fa-check"></i> 5 workspaces</li>
+            <li><i class="fa-solid fa-check"></i> 25 team members</li>
+            <li><i class="fa-solid fa-check"></i> Unlimited integrations</li>
+            <li><i class="fa-solid fa-check"></i> 100GB storage</li>
+            <li><i class="fa-solid fa-check"></i> Priority support</li>
+            <li><i class="fa-solid fa-check"></i> Advanced analytics</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="glass-card pricing-card">
+          <h5>Enterprise</h5>
+          <p class="small">For organizations with custom needs.</p>
+          <div class="price-amount">Custom</div>
+          <a href="404.html" class="btn btn-outline-glass w-100">Contact Sales</a>
+          <ul>
+            <li><i class="fa-solid fa-check"></i> Unlimited workspaces</li>
+            <li><i class="fa-solid fa-check"></i> Unlimited members</li>
+            <li><i class="fa-solid fa-check"></i> SSO & SAML</li>
+            <li><i class="fa-solid fa-check"></i> Unlimited storage</li>
+            <li><i class="fa-solid fa-check"></i> Dedicated account manager</li>
+            <li><i class="fa-solid fa-check"></i> Custom SLA</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Comparison table -->
+<section class="section-dark">
+  <div class="container">
+    <div class="text-center mx-auto mb-5" style="max-width:600px" data-aos="fade-up">
+      <span class="eyebrow">Compare plans</span>
+      <h2 class="section-title">Every feature, side by side</h2>
+    </div>
+    <div class="table-responsive glass-card p-4" data-aos="fade-up">
+      <table class="table table-dash mb-0">
+        <thead><tr><th>Feature</th><th class="text-center">Starter</th><th class="text-center">Professional</th><th class="text-center">Enterprise</th></tr></thead>
+        <tbody>
+          <tr><td>Workspaces</td><td class="text-center">1</td><td class="text-center">5</td><td class="text-center">Unlimited</td></tr>
+          <tr><td>Team members</td><td class="text-center">5</td><td class="text-center">25</td><td class="text-center">Unlimited</td></tr>
+          <tr><td>Integrations</td><td class="text-center">10</td><td class="text-center">Unlimited</td><td class="text-center">Unlimited</td></tr>
+          <tr><td>Storage</td><td class="text-center">10GB</td><td class="text-center">100GB</td><td class="text-center">Unlimited</td></tr>
+          <tr><td>Advanced analytics</td><td class="text-center"><i class="fa-solid fa-xmark text-secondary"></i></td><td class="text-center"><i class="fa-solid fa-check text-success"></i></td><td class="text-center"><i class="fa-solid fa-check text-success"></i></td></tr>
+          <tr><td>SSO & SAML</td><td class="text-center"><i class="fa-solid fa-xmark text-secondary"></i></td><td class="text-center"><i class="fa-solid fa-xmark text-secondary"></i></td><td class="text-center"><i class="fa-solid fa-check text-success"></i></td></tr>
+          <tr><td>Support</td><td class="text-center">Email</td><td class="text-center">Priority</td><td class="text-center">Dedicated</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- FAIR BILLING VALUE -->
+<section>
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 text-center" data-aos="fade-right">
+        <div class="position-relative d-inline-block float-el slow billing-img-wrapper">
+          <!-- Glow background -->
+          <div class="glow-orb billing-glow-orb" style="width:300px;height:300px;background:var(--accent);top:10%;left:10%;filter:blur(80px);opacity:0.35;"></div>
+          <!-- Rounded image card with border and premium drop shadow -->
+          <img src="assets/images/pricing_value.webp" alt="Stackly Fair Billing Metrics" class="img-fluid rounded-4 position-relative billing-img" style="max-height:420px;object-fit:cover;border:1px solid rgba(255,255,255,0.12);box-shadow:0 30px 60px rgba(0,0,0,0.5);z-index:1;">
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <span class="eyebrow">Fair Billing</span>
+        <h2 class="section-title mb-4">Pricing that actually scale with your business</h2>
+        <p class="mb-4">We believe software pricing should be fair, predictable, and transparent. With Stackly, you only pay for active team members. If a user becomes inactive, we automatically credit your account on the next billing cycle. No hidden contracts, no upgrade traps.</p>
+        <div class="row g-3">
+          <div class="col-sm-6">
+            <div class="d-flex align-items-center gap-3 billing-item">
+              <div class="icon-box mb-0 billing-icon" style="width:40px;height:40px;font-size:1rem;flex-shrink:0;"><i class="fa-solid fa-scale-balanced"></i></div>
+              <span class="fw-semibold billing-text">Prorated Credits</span>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="d-flex align-items-center gap-3 billing-item">
+              <div class="icon-box mb-0 billing-icon" style="width:40px;height:40px;font-size:1rem;flex-shrink:0;"><i class="fa-solid fa-rotate-left"></i></div>
+              <span class="fw-semibold billing-text">14-Day Money Back</span>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="d-flex align-items-center gap-3 billing-item">
+              <div class="icon-box mb-0 billing-icon" style="width:40px;height:40px;font-size:1rem;flex-shrink:0;"><i class="fa-solid fa-lock"></i></div>
+              <span class="fw-semibold billing-text">SSL & Data Security</span>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="d-flex align-items-center gap-3 billing-item">
+              <div class="icon-box mb-0 billing-icon" style="width:40px;height:40px;font-size:1rem;flex-shrink:0;"><i class="fa-solid fa-users-gear"></i></div>
+              <span class="fw-semibold billing-text">Flexible Seating Plan</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-4" data-aos="fade-up">
+        <span class="eyebrow">FAQ</span>
+        <h2 class="section-title">Pricing questions</h2>
+      </div>
+      <div class="col-lg-8" data-aos="fade-up" data-aos-delay="100">
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#pfaq1">Do you offer a free trial?</button></h2>
+            <div id="pfaq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body">Yes, every plan includes a 14-day free trial with full feature access.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pfaq2">What payment methods do you accept?</button></h2>
+            <div id="pfaq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">We accept all major credit cards and, on annual Enterprise plans, wire transfer or invoicing.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pfaq3">Can I cancel anytime?</button></h2>
+            <div id="pfaq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Yes, there are no long-term contracts on Starter or Professional. Cancel anytime from billing settings.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <a class="navbar-brand d-inline-block mb-3" href="index.html">
+          <img src="stackly_.webp" alt="Stackly Logo" style="height:38px; width:auto;">
+        </a>
+        <p class="small">The connected workspace for hosting, CRM, automation and analytics Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium harum itaque aperiam, praesentium dolores commodi suscipit. Perferendis reiciendis quo itaque maxime inventore officia nemo repellat, magnam eum vero similique ipsam?.</p>
+        <div class="mt-3">
+          <a href="404.html" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="404.html" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="404.html" class="social-icon"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2 offset-lg-1">
+        <h6>Quick Links</h6>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Contact</h6>
+        <ul class="footer-contact-list">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>2118 Thornridge Cir, New York.</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <span>+088-436-258-001</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <span>Example@gmail.com</span>
+          </li>
+          <li>
+            <i class="fa-regular fa-clock"></i>
+            <span>Mon - Fri: 9 AM - 6 PM</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-headset"></i>
+            <span>Support: +088-436-258-002</span>
+          </li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Newsletter</h6>
+        <form class="footer-newsletter-form" data-fake-submit>
+          <input type="email" class="footer-newsletter-input" placeholder="Enter email" required>
+          <button type="submit" class="footer-newsletter-btn">SUBMIT</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <span>© 2026 Stackly, Inc. All rights reserved.</span>
+      <span>Made for teams who ship.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top"><i class="fa-solid fa-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

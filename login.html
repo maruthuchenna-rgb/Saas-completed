@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login — Stackly</title>
+<meta name="description" content="Log in to your Stackly workspace. The connected SaaS platform for hosting, CRM, automation and analytics.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  /* ─── Auth Split Layout ─── */
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body.auth-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    background: #060917;
+  }
+
+  /* Slim top bar */
+  .auth-topbar {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 40px;
+    background: rgba(6,9,23,0.6);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+  .auth-topbar .back-link {
+    color: rgba(255,255,255,0.55);
+    font-size: 0.88rem;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    transition: color 0.25s;
+  }
+  .auth-topbar .back-link:hover { color: #fff; }
+
+  /* ─── Main Split ─── */
+  .auth-split {
+    display: flex;
+    flex: 1;
+    min-height: 100vh;
+  }
+
+  /* LEFT — image panel */
+  .auth-image-panel {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    display: none;
+  }
+  @media (min-width: 992px) {
+    .auth-image-panel { display: flex; }
+  }
+
+  .auth-image-panel .bg-img {
+    position: absolute;
+    inset: 0;
+    background: url('assets/images/login_bg.webp') center center / cover no-repeat;
+    transform: scale(1.06);
+    animation: bgZoom 14s ease-in-out infinite alternate;
+  }
+  @keyframes bgZoom {
+    from { transform: scale(1.06); }
+    to   { transform: scale(1.14); }
+  }
+
+  /* dark overlay */
+  .auth-image-panel .overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg,
+      rgba(6,9,23,0.78) 0%,
+      rgba(19,32,88,0.55) 50%,
+      rgba(6,9,23,0.85) 100%);
+  }
+
+  /* floating UI mock cards */
+  .auth-image-panel .panel-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 50px;
+    width: 100%;
+    height: 100%;
+  }
+
+  .auth-panel-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(79,125,243,0.18);
+    border: 1px solid rgba(79,125,243,0.35);
+    border-radius: 50px;
+    padding: 6px 16px;
+    font-size: 0.8rem;
+    color: #a5bfff;
+    margin-bottom: 22px;
+    width: fit-content;
+    animation: fadeSlideUp 0.8s ease both;
+  }
+
+  .auth-panel-headline {
+    font-family: 'Sora', sans-serif;
+    font-size: clamp(1.6rem, 2.5vw, 2.4rem);
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.3;
+    margin-bottom: 16px;
+    animation: fadeSlideUp 0.9s ease 0.1s both;
+  }
+
+  .auth-panel-sub {
+    color: rgba(255,255,255,0.58);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    max-width: 340px;
+    animation: fadeSlideUp 1s ease 0.2s both;
+  }
+
+  /* floating stat cards */
+  .stat-card {
+    position: absolute;
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 14px;
+    padding: 14px 20px;
+    animation: floatCard 6s ease-in-out infinite;
+    z-index: 3;
+  }
+  .stat-card .label { font-size: 0.7rem; color: rgba(255,255,255,0.45); margin-bottom: 4px; }
+  .stat-card .value { font-size: 1.3rem; font-weight: 700; color: #fff; }
+  .stat-card .value span { font-size: 0.75rem; color: #4ade80; font-weight: 600; }
+
+  .stat-card:nth-child(1) { top: 22%; right: 8%; animation-delay: 0s; animation-duration: 5.5s; }
+  .stat-card:nth-child(2) { top: 42%; right: 12%; animation-delay: 1.5s; animation-duration: 7s; }
+
+  @keyframes floatCard {
+    0%, 100% { transform: translateY(0px) rotate(-1deg); }
+    50%       { transform: translateY(-12px) rotate(1deg); }
+  }
+
+  /* glow orbs inside panel */
+  .panel-orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    opacity: 0.35;
+    pointer-events: none;
+    z-index: 1;
+    animation: orbPulse 7s ease-in-out infinite;
+  }
+  @keyframes orbPulse {
+    0%, 100% { opacity: 0.28; transform: scale(1); }
+    50%       { opacity: 0.45; transform: scale(1.2); }
+  }
+
+  /* ─── RIGHT — form panel ─── */
+  .auth-form-panel {
+    width: 100%;
+    max-width: 520px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 40px 60px;
+    min-height: 100vh;
+    background: rgba(6,9,23,0.97);
+    position: relative;
+    overflow: hidden;
+  }
+  @media (min-width: 992px) {
+    .auth-form-panel { border-left: 1px solid rgba(255,255,255,0.07); }
+  }
+
+  /* subtle right-panel glow */
+  .auth-form-panel::before {
+    content: '';
+    position: absolute;
+    top: -180px; right: -180px;
+    width: 420px; height: 420px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(79,125,243,0.14) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .auth-form-inner {
+    width: 100%;
+    max-width: 400px;
+    position: relative;
+    z-index: 2;
+    animation: fadeSlideUp 0.7s ease both;
+  }
+
+  @keyframes fadeSlideUp {
+    from { opacity: 0; transform: translateY(28px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .auth-logo-wrap { margin-bottom: 32px; }
+  .auth-logo-wrap img { height: 36px; width: auto; }
+
+  .auth-heading {
+    font-family: 'Sora', sans-serif;
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 6px;
+  }
+  .auth-sub {
+    color: rgba(255,255,255,0.45);
+    font-size: 0.9rem;
+    margin-bottom: 32px;
+  }
+
+  /* Role selector */
+  .role-select {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 4px;
+  }
+  .role-option {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 14px 10px;
+    border-radius: 12px;
+    border: 1.5px solid rgba(255,255,255,0.1);
+    cursor: pointer;
+    color: rgba(255,255,255,0.5);
+    font-size: 0.82rem;
+    transition: all 0.25s ease;
+    background: rgba(255,255,255,0.03);
+  }
+  .role-option input[type="radio"] { display: none; }
+  .role-option i { font-size: 1.2rem; }
+  .role-option.active,
+  .role-option:hover {
+    border-color: var(--primary, #4F7DF3);
+    color: #fff;
+    background: rgba(79,125,243,0.12);
+    box-shadow: 0 0 0 3px rgba(79,125,243,0.1);
+  }
+
+  /* Input fields */
+  .auth-input-group { margin-bottom: 18px; }
+  .auth-input-group label {
+    display: block;
+    font-size: 0.83rem;
+    color: rgba(255,255,255,0.55);
+    margin-bottom: 7px;
+    font-weight: 500;
+  }
+  .auth-input-group .input-wrap {
+    position: relative;
+  }
+  .auth-input-group .input-wrap i {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(255,255,255,0.28);
+    font-size: 0.9rem;
+    pointer-events: none;
+  }
+  .auth-input-group input {
+    width: 100%;
+    background: rgba(255,255,255,0.04);
+    border: 1.5px solid rgba(255,255,255,0.1);
+    border-radius: 10px;
+    color: #fff;
+    font-size: 0.9rem;
+    padding: 12px 14px 12px 40px;
+    outline: none;
+    transition: border-color 0.25s, box-shadow 0.25s;
+  }
+  .auth-input-group input::placeholder { color: rgba(255,255,255,0.2); }
+  .auth-input-group input:focus {
+    border-color: var(--primary, #4F7DF3);
+    box-shadow: 0 0 0 3px rgba(79,125,243,0.15);
+    background: rgba(79,125,243,0.06);
+  }
+
+  /* Submit button */
+  .btn-auth {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #fff;
+    background: linear-gradient(135deg, #4F7DF3 0%, #7B5CFA 100%);
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.3s;
+    margin-top: 6px;
+  }
+  .btn-auth::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.15) 0%, transparent 60%);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .btn-auth:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 28px rgba(79,125,243,0.4);
+  }
+  .btn-auth:hover::after { opacity: 1; }
+  .btn-auth:active { transform: translateY(0); }
+
+  /* helpers */
+  .auth-footer-link {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 0.875rem;
+    color: rgba(255,255,255,0.4);
+  }
+  .auth-footer-link a {
+    background: linear-gradient(90deg, #4F7DF3, #7B5CFA);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .auth-divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 22px 0;
+    color: rgba(255,255,255,0.2);
+    font-size: 0.8rem;
+  }
+  .auth-divider::before, .auth-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: rgba(255,255,255,0.1);
+  }
+
+  .check-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+  }
+  .check-row label { font-size: 0.83rem; color: rgba(255,255,255,0.45); cursor: pointer; display: flex; align-items: center; gap: 7px; }
+  .check-row input[type="checkbox"] { accent-color: #4F7DF3; width: 15px; height: 15px; }
+  .check-row a { font-size: 0.83rem; color: #4F7DF3; text-decoration: none; }
+  .check-row a:hover { text-decoration: underline; }
+
+  /* Social login buttons */
+  .social-login-group {
+    display: flex;
+    gap: 12px;
+  }
+  .btn-social {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 16px;
+    border-radius: 10px;
+    border: 1.5px solid rgba(255,255,255,0.1);
+    background: rgba(255,255,255,0.04);
+    color: rgba(255,255,255,0.8);
+    font-size: 0.88rem;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+  .btn-social i {
+    font-size: 1.1rem;
+  }
+  .btn-social:hover {
+    border-color: rgba(255,255,255,0.25);
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+  }
+  .btn-social.google:hover {
+    border-color: rgba(234,67,53,0.4);
+    background: rgba(234,67,53,0.08);
+    box-shadow: 0 4px 16px rgba(234,67,53,0.15);
+  }
+  .btn-social.github:hover {
+    border-color: rgba(255,255,255,0.35);
+    background: rgba(255,255,255,0.1);
+    box-shadow: 0 4px 16px rgba(255,255,255,0.08);
+  }
+
+  /* ─── Floating particles ─── */
+  .auth-particles {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+  }
+  .particle {
+    position: absolute;
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background: rgba(79,125,243,0.6);
+    animation: particleDrift linear infinite;
+  }
+  @keyframes particleDrift {
+    0%   { transform: translateY(100vh) scale(0); opacity: 0; }
+    10%  { opacity: 0.8; }
+    90%  { opacity: 0.5; }
+    100% { transform: translateY(-20px) scale(1.4); opacity: 0; }
+  }
+</style>
+</head>
+<body class="auth-page">
+
+<!-- Floating particles -->
+<div class="auth-particles" id="particles"></div>
+
+<!-- Top bar -->
+<div class="auth-topbar">
+  <a href="index.html">
+    <img src="stackly_.webp" alt="Stackly" style="height:30px; width:auto;">
+  </a>
+  <a href="index.html" class="back-link">
+    <i class="fa-solid fa-arrow-left"></i> Back to home
+  </a>
+</div>
+
+<!-- Split layout -->
+<div class="auth-split">
+
+  <!-- LEFT: Image Panel -->
+  <div class="auth-image-panel" style="flex:1.1;">
+    <div class="bg-img"></div>
+    <div class="overlay"></div>
+
+    <!-- Glow orbs -->
+    <div class="panel-orb" style="width:380px;height:380px;background:rgba(79,125,243,0.5);top:-60px;left:-80px;animation-delay:0s;"></div>
+    <div class="panel-orb" style="width:280px;height:280px;background:rgba(123,92,250,0.45);bottom:80px;right:-60px;animation-delay:3s;"></div>
+
+    <!-- Floating stat mock cards -->
+    <div class="stat-card">
+      <div class="label">Active Projects</div>
+      <div class="value">248 <span>↑ 12%</span></div>
+    </div>
+    <div class="stat-card">
+      <div class="label">Monthly Revenue</div>
+      <div class="value">$84.2K <span>↑ 8%</span></div>
+    </div>
+
+    <!-- Bottom content -->
+    <div class="panel-content">
+      <div class="auth-panel-badge">
+        <i class="fa-solid fa-circle-check" style="color:#4ade80;"></i>
+        Trusted by 10,000+ teams worldwide
+      </div>
+      <h2 class="auth-panel-headline">Your entire workspace,<br>one seamless login.</h2>
+      <p class="auth-panel-sub">Hosting, CRM, automation, and analytics — all connected and ready the moment you sign in.</p>
+    </div>
+  </div>
+
+  <!-- RIGHT: Form Panel -->
+  <div class="auth-form-panel">
+    <div class="auth-form-inner">
+
+      <div class="auth-logo-wrap">
+        <img src="stackly_.webp" alt="Stackly Logo">
+      </div>
+
+      <h1 class="auth-heading">Welcome back</h1>
+      <p class="auth-sub">Log in to your Stackly workspace</p>
+
+      <form id="loginForm">
+        <!-- Role -->
+        <div class="auth-input-group">
+          <label>I am logging in as</label>
+          <div class="role-select">
+            <label class="role-option active" id="roleAdmin">
+              <input type="radio" name="role" value="admin" checked>
+              <i class="fa-solid fa-user-shield"></i>
+              <span>Admin</span>
+            </label>
+            <label class="role-option" id="roleClient">
+              <input type="radio" name="role" value="client">
+              <i class="fa-solid fa-user"></i>
+              <span>Client</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="auth-input-group">
+          <label for="loginEmail">Email address</label>
+          <div class="input-wrap">
+            <i class="fa-solid fa-envelope"></i>
+            <input type="email" id="loginEmail" placeholder="you@company.com" required>
+          </div>
+        </div>
+
+        <!-- Password -->
+        <div class="auth-input-group">
+          <label for="loginPass">Password</label>
+          <div class="input-wrap">
+            <i class="fa-solid fa-lock"></i>
+            <input type="password" id="loginPass" placeholder="••••••••" required>
+          </div>
+        </div>
+
+        <!-- Remember / Forgot -->
+        <div class="check-row">
+          <label>
+            <input type="checkbox" id="remember">
+            Remember me
+          </label>
+          <a href="404.html">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn-auth" id="loginBtn">
+          <i class="fa-solid fa-arrow-right-to-bracket me-2"></i>Log In
+        </button>
+      </form>
+
+      <div class="auth-divider">or continue with</div>
+
+      <div class="social-login-group">
+        <a href="404.html" class="btn-social google">
+          <i class="fa-brands fa-google"></i>
+          Google
+        </a>
+        <a href="404.html" class="btn-social github">
+          <i class="fa-brands fa-github"></i>
+          GitHub
+        </a>
+      </div>
+
+      <p class="auth-footer-link">
+        Don't have an account? <a href="signup.html">Sign up free</a>
+      </p>
+    </div>
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // ── Role toggle ──
+  document.querySelectorAll('.role-option').forEach(opt => {
+    opt.addEventListener('click', () => {
+      document.querySelectorAll('.role-option').forEach(o => o.classList.remove('active'));
+      opt.classList.add('active');
+    });
+  });
+
+  // ── Form submit redirect ──
+  document.getElementById('loginForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const role = document.querySelector('input[name=role]:checked').value;
+    const email = document.getElementById('loginEmail').value;
+    const btn = document.getElementById('loginBtn');
+    btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin me-2"></i>Signing in…';
+    btn.disabled = true;
+    // Store login info for dashboard display
+    localStorage.setItem('stackly_user_email', email);
+    localStorage.setItem('stackly_user_role', role);
+    setTimeout(() => {
+      window.location.href = role === 'admin'
+        ? 'dashboard/admin-dashboard.html'
+        : 'dashboard/client-dashboard.html';
+    }, 900);
+  });
+
+  // ── Generate floating particles ──
+  const container = document.getElementById('particles');
+  for (let i = 0; i < 22; i++) {
+    const p = document.createElement('div');
+    p.className = 'particle';
+    const size = Math.random() * 3 + 2;
+    p.style.cssText = `
+      left: ${Math.random() * 100}%;
+      width: ${size}px;
+      height: ${size}px;
+      animation-duration: ${Math.random() * 14 + 8}s;
+      animation-delay: ${Math.random() * 10}s;
+      opacity: ${Math.random() * 0.6 + 0.2};
+      background: ${Math.random() > 0.5 ? 'rgba(79,125,243,0.7)' : 'rgba(123,92,250,0.65)'};
+    `;
+    container.appendChild(p);
+  }
+</script>
+</body>
+</html>

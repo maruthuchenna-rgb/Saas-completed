@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services — Stackly</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="stackly_.webp" alt="stackly-logo" height="45px" width="auto" style="object-fit:contain;">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"><i class="fa-solid fa-bars"></i></button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+        <button class="theme-toggle-btn"><i class="fa-solid fa-sun"></i></button>
+        <a href="login.html" class="nav-link mb-0">Login</a>
+        <a href="signup.html" class="btn btn-gradient btn-sm">Sign Up</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="hero position-relative d-flex align-items-center justify-content-center" style="min-height:55vh;overflow:hidden;padding-top:140px;padding-bottom:80px;">
+  <!-- Background Image -->
+  <img
+    src="assets/images/services_hero.webp"
+    alt="Stackly connected services network"
+    class="position-absolute w-100 h-100"
+    style="top:0;left:0;object-fit:cover;object-position:center;z-index:0;"
+    fetchpriority="high"
+  >
+  <!-- Premium multi-stop overlay: deep dark + brand tint -->
+  <div class="position-absolute w-100 h-100" style="top:0;left:0;z-index:1;background:linear-gradient(135deg,rgba(10,14,40,0.85) 0%,rgba(79,125,243,0.25) 50%,rgba(10,14,40,0.85) 100%);"></div>
+  <!-- Subtle top vignette -->
+  <div class="position-absolute w-100" style="top:0;left:0;height:120px;z-index:2;background:linear-gradient(to bottom,rgba(10,14,40,0.6),transparent);"></div>
+  <!-- Subtle bottom vignette -->
+  <div class="position-absolute w-100" style="bottom:0;left:0;height:120px;z-index:2;background:linear-gradient(to top,rgba(10,14,40,0.72),transparent);"></div>
+
+  <div class="container text-center position-relative" style="z-index:3;" data-aos="fade-up">
+    <span class="eyebrow">Services</span>
+    <h1 class="mb-3" style="text-shadow:0 4px 24px rgba(0,0,0,0.55);">Six products. One connected platform.</h1>
+    <p class="lead mx-auto" style="text-shadow:0 2px 10px rgba(0,0,0,0.45);">Use one, use all six — every Stackly product shares the same data model, permissions, and billing.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-6" data-aos="fade-up">
+        <div class="glass-card p-0 overflow-hidden h-100">
+          <img src="assets/images/svc_hosting_wide.webp" alt="Cloud Hosting" class="img-fluid w-100" style="height:200px;object-fit:cover;">
+          <div class="p-4 p-lg-5">
+            <div class="icon-box mb-3"><i class="fa-solid fa-cloud"></i></div>
+            <h3>Cloud Hosting</h3>
+            <p>Deploy in one click with auto-scaling infrastructure across global edge nodes. Zero-downtime deploys, automatic rollback, and 99.9% uptime backed by an SLA.</p>
+            <ul class="feature-list mt-3">
+              <li><i class="fa-solid fa-circle-check"></i><span>Global edge network in 30+ regions</span></li>
+              <li><i class="fa-solid fa-circle-check"></i><span>Automatic scaling under load</span></li>
+              <li><i class="fa-solid fa-circle-check"></i><span>Built-in DDoS protection</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card p-0 overflow-hidden h-100">
+          <img src="assets/images/svc_crm_wide.webp" alt="CRM Software" class="img-fluid w-100" style="height:200px;object-fit:cover;">
+          <div class="p-4 p-lg-5">
+            <div class="icon-box mb-3"><i class="fa-solid fa-users"></i></div>
+            <h3>CRM Software</h3>
+            <p>Track every deal from first touch to close in a pipeline your sales team will actually keep updated, with activity feeds pulled straight from email and calls.</p>
+            <ul class="feature-list mt-3">
+              <li><i class="fa-solid fa-circle-check"></i><span>Visual pipeline with custom stages</span></li>
+              <li><i class="fa-solid fa-circle-check"></i><span>Email and call sync</span></li>
+              <li><i class="fa-solid fa-circle-check"></i><span>Deal forecasting</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-up">
+        <div class="glass-card p-0 overflow-hidden h-100">
+          <img src="assets/images/svc_ai_wide.webp" alt="AI Automation" class="img-fluid w-100" style="height:200px;object-fit:cover;">
+          <div class="p-4 p-lg-5">
+            <div class="icon-box mb-3"><i class="fa-solid fa-robot"></i></div>
+            <h3>AI Automation</h3>
+            <p>Turn multi-step busywork into a single trigger with a no-code workflow builder that connects across every Stackly product and 250+ external tools.</p>
+            <ul class="feature-list mt-3">
+              <li><i class="fa-solid fa-circle-check"></i><span>Drag-and-drop workflow builder</span></li>
+              <li><i class="fa-solid fa-circle-check"></i><span>AI-suggested automations</span></li>
+              <li><i class="fa-solid fa-circle-check"></i><span>Conditional branching logic</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card p-0 overflow-hidden h-100">
+          <img src="assets/images/svc_mobile_wide.webp" alt="Mobile Apps" class="img-fluid w-100" style="height:200px;object-fit:cover;">
+          <div class="p-4 p-lg-5">
+            <div class="icon-box mb-3"><i class="fa-solid fa-mobile-screen"></i></div>
+            <h3>Mobile Apps</h3>
+            <p>Ship native-feeling iOS and Android companions built on the same data layer as your web workspace, with push notifications and offline sync included.</p>
+            <ul class="feature-list mt-3">
+              <li><i class="fa-solid fa-circle-check"></i><span>iOS and Android SDKs</span></li>
+              <li><i class="fa-solid fa-circle-check"></i><span>Offline-first sync</span></li>
+              <li><i class="fa-solid fa-circle-check"></i><span>Push notification templates</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-up">
+        <div class="glass-card p-0 overflow-hidden h-100">
+          <img src="assets/images/svc_api_wide.webp" alt="API Integration" class="img-fluid w-100" style="height:200px;object-fit:cover;">
+          <div class="p-4 p-lg-5">
+            <div class="icon-box mb-3"><i class="fa-solid fa-plug"></i></div>
+            <h3>API Integration</h3>
+            <p>Connect 250+ tools with typed webhooks and a versioned REST + GraphQL API, complete with SDKs for the languages your team already uses.</p>
+            <ul class="feature-list mt-3">
+              <li><i class="fa-solid fa-circle-check"></i><span>REST + GraphQL endpoints</span></li>
+              <li><i class="fa-solid fa-circle-check"></i><span>Signed, retryable webhooks</span></li>
+              <li><i class="fa-solid fa-circle-check"></i><span>Sandbox environment</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card p-0 overflow-hidden h-100">
+          <img src="assets/images/svc_analytics_wide.webp" alt="Analytics" class="img-fluid w-100" style="height:200px;object-fit:cover;">
+          <div class="p-4 p-lg-5">
+            <div class="icon-box mb-3"><i class="fa-solid fa-chart-line"></i></div>
+            <h3>Analytics</h3>
+            <p>Real-time dashboards that surface the metric that actually moved this week, with saved views and scheduled reports delivered straight to Slack or email.</p>
+            <ul class="feature-list mt-3">
+              <li><i class="fa-solid fa-circle-check"></i><span>Real-time dashboards</span></li>
+              <li><i class="fa-solid fa-circle-check"></i><span>Custom saved reports</span></li>
+              <li><i class="fa-solid fa-circle-check"></i><span>Scheduled delivery</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GLOBAL INFRASTRUCTURE -->
+<section>
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 text-center" data-aos="fade-right">
+        <div class="position-relative d-inline-block float-el slow infra-img-wrapper">
+          <!-- Glow background -->
+          <div class="glow-orb infra-glow-orb" style="width:300px;height:300px;background:var(--primary);top:10%;left:10%;filter:blur(80px);opacity:0.35;"></div>
+          <!-- Rounded image card with border and premium drop shadow -->
+          <img src="assets/images/services_infra.webp" alt="Stackly Global Edge Network" class="img-fluid rounded-4 position-relative infra-img" style="max-height:420px;object-fit:cover;border:1px solid rgba(255,255,255,0.12);box-shadow:0 30px 60px rgba(0,0,0,0.5);z-index:1;">
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <span class="eyebrow">Global Infrastructure</span>
+        <h2 class="section-title mb-4">A global edge network designed for scale</h2>
+        <p class="mb-4">All Stackly products run on our proprietary global edge network. Your data is replicated in real-time across 30+ server regions, ensuring sub-100ms response times worldwide, automatic failover, and solid security.</p>
+        <div class="row g-3">
+          <div class="col-sm-6">
+            <div class="d-flex align-items-center gap-3 infra-item">
+              <div class="icon-box mb-0 infra-icon" style="width:40px;height:40px;font-size:1rem;flex-shrink:0;"><i class="fa-solid fa-server"></i></div>
+              <span class="fw-semibold infra-text">30+ Global Regions</span>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="d-flex align-items-center gap-3 infra-item">
+              <div class="icon-box mb-0 infra-icon" style="width:40px;height:40px;font-size:1rem;flex-shrink:0;"><i class="fa-solid fa-shield-halved"></i></div>
+              <span class="fw-semibold infra-text">Enterprise DDoS Protection</span>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="d-flex align-items-center gap-3 infra-item">
+              <div class="icon-box mb-0 infra-icon" style="width:40px;height:40px;font-size:1rem;flex-shrink:0;"><i class="fa-solid fa-chart-simple"></i></div>
+              <span class="fw-semibold infra-text">99.99% Uptime Guarantee</span>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="d-flex align-items-center gap-3 infra-item">
+              <div class="icon-box mb-0 infra-icon" style="width:40px;height:40px;font-size:1rem;flex-shrink:0;"><i class="fa-solid fa-globe"></i></div>
+              <span class="fw-semibold infra-text">Anycast DNS Routing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Technologies -->
+<section class="section-dark text-center">
+  <div class="container">
+    <span class="eyebrow">Under the hood</span>
+    <h2 class="section-title mb-5">Built on infrastructure you can trust</h2>
+    <div class="d-flex flex-wrap justify-content-center gap-3" data-aos="fade-up">
+      <span class="glass-card px-4 py-3 tech-badge tech-aws"><i class="fa-brands fa-aws me-2"></i>AWS</span>
+      <span class="glass-card px-4 py-3 tech-badge tech-k8s"><i class="fa-solid fa-server me-2"></i>Kubernetes</span>
+      <span class="glass-card px-4 py-3 tech-badge tech-cloudflare"><i class="fa-solid fa-bolt me-2"></i>Cloudflare</span>
+      <span class="glass-card px-4 py-3 tech-badge tech-postgres"><i class="fa-solid fa-database me-2"></i>PostgreSQL</span>
+      <span class="glass-card px-4 py-3 tech-badge tech-react"><i class="fa-brands fa-react me-2"></i>React</span>
+      <span class="glass-card px-4 py-3 tech-badge tech-soc2"><i class="fa-solid fa-shield me-2"></i>SOC 2</span>
+    </div>
+  </div>
+</section>
+
+<!-- Benefits + CTA -->
+<section>
+  <div class="container">
+    <div class="glass-card p-5 text-center" data-aos="zoom-in">
+      <h2 class="section-title">Ready to consolidate your stack?</h2>
+      <p class="section-sub mx-auto mb-4">Start a 14-day trial — no credit card, cancel anytime.</p>
+      <a href="404.html" class="btn btn-gradient">Get Started Free</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <a class="navbar-brand d-inline-block mb-3" href="index.html">
+          <img src="stackly_.webp" alt="Stackly Logo" style="height:38px; width:auto;">
+        </a>
+        <p class="small">The connected workspace for hosting, CRM, automation and analytics Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium harum itaque aperiam, praesentium dolores commodi suscipit. Perferendis reiciendis quo itaque maxime inventore officia nemo repellat, magnam eum vero similique ipsam?.</p>
+        <div class="mt-3">
+          <a href="404.html" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="404.html" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="404.html" class="social-icon"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2 offset-lg-1">
+        <h6>Quick Links</h6>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Contact</h6>
+        <ul class="footer-contact-list">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>2118 Thornridge Cir, New York.</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <span>+088-436-258-001</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <span>Example@gmail.com</span>
+          </li>
+          <li>
+            <i class="fa-regular fa-clock"></i>
+            <span>Mon - Fri: 9 AM - 6 PM</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-headset"></i>
+            <span>Support: +088-436-258-002</span>
+          </li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Newsletter</h6>
+        <form class="footer-newsletter-form" data-fake-submit>
+          <input type="email" class="footer-newsletter-input" placeholder="Enter email" required>
+          <button type="submit" class="footer-newsletter-btn">SUBMIT</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <span>© 2026 Stackly, Inc. All rights reserved.</span>
+      <span>Made for teams who ship.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top"><i class="fa-solid fa-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

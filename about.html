@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Stackly</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+   <a class="navbar-brand" href="index.html">
+      <img src="stackly_.webp" alt="stackly-logo" height="45px" width="auto" style="object-fit:contain;">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"><i class="fa-solid fa-bars"></i></button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+        <button class="theme-toggle-btn"><i class="fa-solid fa-sun"></i></button>
+        <a href="login.html" class="nav-link mb-0">Login</a>
+        <a href="signup.html" class="btn btn-gradient btn-sm">Sign Up</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="about-hero-bg position-relative d-flex align-items-center justify-content-center" style="min-height:70vh;overflow:hidden;">
+  <!-- Background Image -->
+  <img
+    src="assets/images/about_hero.webp"
+    alt="Stackly team collaborating in a modern workspace"
+    class="position-absolute w-100 h-100"
+    style="top:0;left:0;object-fit:cover;object-position:center 35%;z-index:0;"
+    fetchpriority="high"
+  >
+  <!-- Premium multi-stop overlay: deep dark + brand tint -->
+  <div class="position-absolute w-100 h-100" style="top:0;left:0;z-index:1;background:linear-gradient(135deg,rgba(10,14,40,0.88) 0%,rgba(79,125,243,0.35) 55%,rgba(10,14,40,0.82) 100%);"></div>
+  <!-- Subtle top vignette -->
+  <div class="position-absolute w-100" style="top:0;left:0;height:120px;z-index:2;background:linear-gradient(to bottom,rgba(10,14,40,0.6),transparent);"></div>
+  <!-- Subtle bottom vignette -->
+  <div class="position-absolute w-100" style="bottom:0;left:0;height:120px;z-index:2;background:linear-gradient(to top,rgba(10,14,40,0.72),transparent);"></div>
+
+  <!-- Content -->
+  <div class="container text-center position-relative py-5" style="z-index:3;" data-aos="fade-up">
+    <span class="eyebrow" style="letter-spacing:0.2em;font-size:0.8rem;">About Stackly</span>
+    <h1 class="mb-4 mt-2" style="font-size:clamp(2rem,4.5vw,3.4rem);font-weight:800;line-height:1.15;text-shadow:0 4px 24px rgba(0,0,0,0.45);">
+      We build the software layer<br class="d-none d-md-block"> between your team and busywork
+    </h1>
+    <p class="lead mx-auto mb-4" style="max-width:620px;opacity:0.88;text-shadow:0 2px 12px rgba(0,0,0,0.4);">
+      Founded by engineers tired of stitching five SaaS tools together, Stackly is the connected workspace we always wanted to buy.
+    </p>
+    <div class="d-flex flex-wrap gap-3 justify-content-center mt-2">
+      <a href="404.html" class="btn btn-gradient px-4">Explore Services</a>
+      <a href="404.html" class="btn btn-outline-glass px-4">Get in Touch</a>
+    </div>
+  </div>
+</section>
+
+<!-- MISSION / VISION -->
+<section>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6" data-aos="fade-up">
+        <div class="glass-card p-4 p-lg-5 h-100">
+          <div class="icon-box mb-3"><i class="fa-solid fa-bullseye"></i></div>
+          <h3>Our Mission</h3>
+          <p>Give growing teams enterprise-grade tooling without the enterprise price tag or the six-month rollout. One workspace, connected by default.</p>
+        </div>
+      </div>
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card p-4 p-lg-5 h-100">
+          <div class="icon-box mb-3"><i class="fa-solid fa-eye"></i></div>
+          <h3>Our Vision</h3>
+          <p>A world where switching tools doesn't mean losing your data, your context, or your team's momentum — software that compounds instead of fragments.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="section-dark">
+  <div class="container">
+    <div class="text-center mx-auto mb-5" style="max-width:600px" data-aos="fade-up">
+      <span class="eyebrow">Our journey</span>
+      <h2 class="section-title">From side project to 15,000 teams</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-3" data-aos="fade-up"><div class="glass-card p-4 h-100"><h3 class="text-gradient">2021</h3><p class="mb-0">Stackly starts as an internal tool for a five-person dev shop.</p></div></div>
+      <div class="col-md-3" data-aos="fade-up" data-aos-delay="50"><div class="glass-card p-4 h-100"><h3 class="text-gradient">2022</h3><p class="mb-0">Public launch. First 1,000 customers in six months.</p></div></div>
+      <div class="col-md-3" data-aos="fade-up" data-aos-delay="100"><div class="glass-card p-4 h-100"><h3 class="text-gradient">2024</h3><p class="mb-0">SOC 2 Type II certified. CRM and Automation modules ship.</p></div></div>
+      <div class="col-md-3" data-aos="fade-up" data-aos-delay="150"><div class="glass-card p-4 h-100"><h3 class="text-gradient">2026</h3><p class="mb-0">15,000+ teams, 99.9% uptime, offices on two continents.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section>
+  <div class="container">
+    <div class="text-center mx-auto mb-5" style="max-width:600px" data-aos="fade-up">
+      <span class="eyebrow">Leadership</span>
+      <h2 class="section-title">The people behind Stackly</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-3" data-aos="fade-up">
+        <div class="glass-card p-4 text-center">
+          <img src="assets/images/aisha_rahman.webp" alt="Aisha Rahman" class="rounded-circle mx-auto mb-3" style="width:88px;height:88px;object-fit:cover;border: 1px solid rgba(255,255,255,0.1);">
+          <h6 class="mb-0">Aisha Rahman</h6><span class="small">Co-founder & CEO</span>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="50">
+        <div class="glass-card p-4 text-center">
+          <img src="assets/images/daniel_okafor.webp" alt="Daniel Okafor" class="rounded-circle mx-auto mb-3" style="width:88px;height:88px;object-fit:cover;border: 1px solid rgba(255,255,255,0.1);">
+          <h6 class="mb-0">Daniel Okafor</h6><span class="small">Co-founder & CTO</span>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card p-4 text-center">
+          <img src="assets/images/sofia_marin.webp" alt="Sofia Marin" class="rounded-circle mx-auto mb-3" style="width:88px;height:88px;object-fit:cover;border: 1px solid rgba(255,255,255,0.1);">
+          <h6 class="mb-0">Sofia Marin</h6><span class="small">VP of Product</span>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="150">
+        <div class="glass-card p-4 text-center">
+          <img src="assets/images/ravi_chandran.webp" alt="Ravi Chandran" class="rounded-circle mx-auto mb-3" style="width:88px;height:88px;object-fit:cover;border: 1px solid rgba(255,255,255,0.1);">
+          <h6 class="mb-0">Ravi Chandran</h6><span class="small">Head of Customer Success</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CULTURE & ENVIRONMENT -->
+<section>
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6" data-aos="fade-right">
+        <span class="eyebrow">Workspace Culture</span>
+        <h2 class="section-title mb-4">A culture built on transparency and speed</h2>
+        <p class="mb-4">At Stackly, we believe great software starts with a healthy, collaborative workspace. We work in open cycles, iterate fast, and build tools that solve real problems. No layers of management, just focus on shipping excellence.</p>
+        <div class="row g-3">
+          <div class="col-sm-6">
+            <div class="d-flex align-items-center gap-3 culture-item">
+              <div class="icon-box mb-0 culture-icon" style="width:40px;height:40px;font-size:1rem;flex-shrink:0;"><i class="fa-solid fa-bolt"></i></div>
+              <span class="fw-semibold culture-text">Velocity First</span>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="d-flex align-items-center gap-3 culture-item">
+              <div class="icon-box mb-0 culture-icon" style="width:40px;height:40px;font-size:1rem;flex-shrink:0;"><i class="fa-solid fa-heart"></i></div>
+              <span class="fw-semibold culture-text">Team Focused</span>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="d-flex align-items-center gap-3 culture-item">
+              <div class="icon-box mb-0 culture-icon" style="width:40px;height:40px;font-size:1rem;flex-shrink:0;"><i class="fa-solid fa-gem"></i></div>
+              <span class="fw-semibold culture-text">Polish & Detail</span>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="d-flex align-items-center gap-3 culture-item">
+              <div class="icon-box mb-0 culture-icon" style="width:40px;height:40px;font-size:1rem;flex-shrink:0;"><i class="fa-solid fa-fingerprint"></i></div>
+              <span class="fw-semibold culture-text">True Ownership</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 text-center" data-aos="fade-left">
+        <div class="position-relative d-inline-block float-el slow culture-img-wrapper">
+          <!-- Glow background -->
+          <div class="glow-orb culture-glow-orb" style="width:300px;height:300px;background:var(--accent);top:10%;left:10%;filter:blur(80px);opacity:0.35;"></div>
+          <!-- Rounded image card with border and premium drop shadow -->
+          <img src="assets/images/about_culture.webp" alt="Stackly modern office workspace" class="img-fluid rounded-4 position-relative culture-img" style="max-height:420px;object-fit:cover;border:1px solid rgba(255,255,255,0.12);box-shadow:0 30px 60px rgba(0,0,0,0.5);z-index:1;">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL STRIP -->
+<section class="section-dark">
+  <div class="container">
+    <div class="glass-card p-5 text-center mx-auto" style="max-width:760px" data-aos="zoom-in">
+      <i class="fa-solid fa-quote-left fs-2 text-gradient mb-3 d-block"></i>
+      <p class="fs-5 text-white-50">"Stackly's team treats support tickets like product feedback, not a queue to clear. That mindset shows in every release."</p>
+      <strong class="text-white d-block mt-3">Jonas Weber</strong><span class="small">VP Engineering, Northwind</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <a class="navbar-brand d-inline-block mb-3" href="index.html">
+          <img src="stackly_.webp" alt="Stackly Logo" style="height:38px; width:auto;">
+        </a>
+        <p class="small">The connected workspace for hosting, CRM, automation and analytics Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium harum itaque aperiam, praesentium dolores commodi suscipit. Perferendis reiciendis quo itaque maxime inventore officia nemo repellat, magnam eum vero similique ipsam?.</p>
+        <div class="mt-3">
+          <a href="404.html" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="404.html" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="404.html" class="social-icon"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2 offset-lg-1">
+        <h6>Quick Links</h6>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Contact</h6>
+        <ul class="footer-contact-list">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>2118 Thornridge Cir, New York.</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <span>+088-436-258-001</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <span>Example@gmail.com</span>
+          </li>
+          <li>
+            <i class="fa-regular fa-clock"></i>
+            <span>Mon - Fri: 9 AM - 6 PM</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-headset"></i>
+            <span>Support: +088-436-258-002</span>
+          </li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Newsletter</h6>
+        <form class="footer-newsletter-form" data-fake-submit>
+          <input type="email" class="footer-newsletter-input" placeholder="Enter email" required>
+          <button type="submit" class="footer-newsletter-btn">SUBMIT</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <span>© 2026 Stackly, Inc. All rights reserved.</span>
+      <span>Made for teams who ship.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top"><i class="fa-solid fa-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

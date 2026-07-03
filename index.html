@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stackly — Transform Your Business with Smart SaaS Solutions</title>
+<meta name="description" content="Stackly gives growing teams cloud hosting, CRM, AI automation and analytics in one connected platform.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/hero3d.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="stackly_.webp" alt="stackly-logo" height="45px" width="auto" style="object-fit:contain;">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+        <button class="theme-toggle-btn"><i class="fa-solid fa-sun"></i></button>
+        <a href="login.html" class="nav-link mb-0">Login</a>
+        <a href="signup.html" class="btn btn-gradient btn-sm">Sign Up</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO 3D PREMIUM ================= -->
+<section class="hero-3d" id="hero">
+
+  <!-- THREE.JS WebGL Canvas -->
+  <canvas id="hero-canvas"></canvas>
+
+  <!-- Animated Grid Overlay -->
+  <div class="hero-grid-overlay"></div>
+
+  <!-- Noise film grain overlay -->
+  <div class="hero-noise"></div>
+
+  <!-- Glow orbs -->
+  <div class="hero-orb hero-orb-1"></div>
+  <div class="hero-orb hero-orb-2"></div>
+  <div class="hero-orb hero-orb-3"></div>
+
+  <div class="container hero-3d-inner">
+    <div class="row align-items-center min-vh-100 py-5">
+
+      <!-- LEFT CONTENT -->
+      <div class="col-lg-5 hero-left">
+
+        <!-- Animated badge -->
+        <div class="hero-live-badge">
+          <span class="live-dot"></span>
+          <span>Trusted by <strong>15,000+</strong> teams worldwide</span>
+          <span class="badge-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+
+        <!-- Main headline -->
+        <h1 class="hero-3d-title">
+          Transform Your
+          <span class="hero-3d-highlight">
+            <span class="typed-word" id="typed-word">Business</span>
+            <span class="typed-cursor">|</span>
+          </span>
+          <br>with <span class="hero-gradient-text">Smart SaaS</span>
+        </h1>
+
+        <!-- Sub copy -->
+        <p class="hero-3d-lead">
+          Stackly unifies hosting, CRM, AI automation and analytics into one
+          connected workspace — so your team ships faster without stitching
+          together five different tools.
+        </p>
+
+        <!-- CTA row -->
+        <div class="hero-cta-row">
+          <a href="404.html" class="btn-3d-primary">
+            <span>Get Started Free</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="404.html" class="btn-3d-ghost">
+            <span class="play-ring"><i class="fa-solid fa-play"></i></span>
+            <span>Watch Demo</span>
+          </a>
+        </div>
+
+        <!-- Trust row -->
+        <div class="hero-trust-row">
+          <div class="trust-avatars">
+            <img src="https://i.pravatar.cc/36?img=1" alt="user">
+            <img src="https://i.pravatar.cc/36?img=2" alt="user">
+            <img src="https://i.pravatar.cc/36?img=3" alt="user">
+            <img src="https://i.pravatar.cc/36?img=4" alt="user">
+          </div>
+          <div class="trust-text">
+            <div class="trust-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <span>4.9/5 from 2,400+ reviews</span>
+          </div>
+        </div>
+
+        <!-- Stats ticker -->
+        <div class="hero-3d-stats">
+          <div class="stat-item">
+            <span class="stat-num" data-count="15" data-suffix="K+">0</span>
+            <span class="stat-label">Active Users</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num" data-count="99.9" data-suffix="%">0</span>
+            <span class="stat-label">Uptime SLA</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num" data-count="250" data-suffix="+">0</span>
+            <span class="stat-label">Integrations</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT — Premium Video Showcase -->
+      <div class="col-lg-7 hero-right" id="hero-right">
+        <div class="hero-video-wrapper" data-aos="zoom-in" data-aos-delay="200">
+          <div class="hero-video-header">
+            <div class="hero-video-dots">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <span class="hero-video-title">Stackly Workspace Live Demo</span>
+          </div>
+          <div class="hero-video-container">
+            <video autoplay loop muted playsinline>
+              <source src="assets/video/give_another_videos.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+            <div class="hero-video-overlay"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Logo marquee -->
+    <div class="hero-marquee-wrap">
+      <p class="marquee-label">Loved by teams at</p>
+      <div class="logo-marquee">
+        <div class="logo-track">
+          <span class="logo-chip"><i class="fa-solid fa-circle-dot"></i> NORTHWIND</span>
+          <span class="logo-chip"><i class="fa-solid fa-circle-dot"></i> VERTEX AI</span>
+          <span class="logo-chip"><i class="fa-solid fa-circle-dot"></i> HALCYON</span>
+          <span class="logo-chip"><i class="fa-solid fa-circle-dot"></i> ORBITAL</span>
+          <span class="logo-chip"><i class="fa-solid fa-circle-dot"></i> PIXELFORGE</span>
+          <span class="logo-chip"><i class="fa-solid fa-circle-dot"></i> BLUEROOT</span>
+          <span class="logo-chip"><i class="fa-solid fa-circle-dot"></i> SYNAPSE</span>
+          <span class="logo-chip"><i class="fa-solid fa-circle-dot"></i> NORTHWIND</span>
+          <span class="logo-chip"><i class="fa-solid fa-circle-dot"></i> VERTEX AI</span>
+          <span class="logo-chip"><i class="fa-solid fa-circle-dot"></i> HALCYON</span>
+          <span class="logo-chip"><i class="fa-solid fa-circle-dot"></i> ORBITAL</span>
+          <span class="logo-chip"><i class="fa-solid fa-circle-dot"></i> PIXELFORGE</span>
+          <span class="logo-chip"><i class="fa-solid fa-circle-dot"></i> BLUEROOT</span>
+          <span class="logo-chip"><i class="fa-solid fa-circle-dot"></i> SYNAPSE</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll cue -->
+  <div class="hero-scroll-cue">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Scroll to explore</span>
+  </div>
+
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="services">
+  <div class="container">
+    <div class="text-center mx-auto mb-5" style="max-width:640px" data-aos="fade-up">
+      <span class="eyebrow">What we offer</span>
+      <h2 class="section-title">Everything your stack needs, under one roof</h2>
+      <p class="section-sub mx-auto">Six connected products that talk to each other by default — no middleware required.</p>
+    </div>
+    <div class="row g-4">
+      <!-- Service cards -->
+      <div class="col-md-6 col-lg-4" data-aos="fade-up">
+        <div class="glass-card service-card">
+          <div class="icon-box"><img src="assets/images/service_hosting.webp" alt="Cloud Hosting" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;"></div>
+          <h4>Cloud Hosting</h4>
+          <p>Auto-scaling infrastructure with global edge nodes and zero-downtime deploys.</p>
+          <a href="404.html" class="arrow-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card service-card">
+          <div class="icon-box"><img src="assets/images/service_crm.webp" alt="CRM Software" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;"></div>
+          <h4>CRM Software</h4>
+          <p>Track every deal and conversation in a pipeline your sales team will actually use.</p>
+          <a href="404.html" class="arrow-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="glass-card service-card">
+          <div class="icon-box"><img src="assets/images/service_ai.webp" alt="AI Automation" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;"></div>
+          <h4>AI Automation</h4>
+          <p>Turn multi-step busywork into a single trigger with no-code workflow builders.</p>
+          <a href="404.html" class="arrow-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up">
+        <div class="glass-card service-card">
+          <div class="icon-box"><img src="assets/images/service_mobile.webp" alt="Mobile Apps" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;"></div>
+          <h4>Mobile Apps</h4>
+          <p>Ship native-feeling iOS and Android companions from the same data layer.</p>
+          <a href="404.html" class="arrow-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card service-card">
+          <div class="icon-box"><img src="assets/images/service_api.webp" alt="API Integration" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;"></div>
+          <h4>API Integration</h4>
+          <p>Connect 250+ tools with typed webhooks and a versioned REST + GraphQL API.</p>
+          <a href="404.html" class="arrow-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="glass-card service-card">
+          <div class="icon-box"><img src="assets/images/service_analytics.webp" alt="Analytics" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;"></div>
+          <h4>Analytics</h4>
+          <p>Real-time dashboards that surface the metric that actually moved this week.</p>
+          <a href="404.html" class="arrow-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY CHOOSE US ================= -->
+<section class="section-dark">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6" data-aos="fade-right">
+        <div class="glass-card p-2 overflow-hidden">
+          <img src="assets/images/dashboard_mockup.webp" alt="Stackly Dashboard Preview" class="img-fluid rounded-4 w-100" style="object-fit: cover; border: 1px solid rgba(255,255,255,0.1);">
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <span class="eyebrow">Why Stackly</span>
+        <h2 class="section-title">Built for teams who outgrew spreadsheets and side tools</h2>
+        <p class="section-sub mb-4">Every product shares the same data model, so a change in your CRM shows up in analytics instantly — no exports, no sync jobs.</p>
+        <ul class="feature-list">
+          <li><i class="fa-solid fa-circle-check fs-5"></i><div><strong class="text-white">One login, one bill.</strong><br><span class="text-gray-op">Every product under a single workspace and invoice.</span></div></li>
+          <li><i class="fa-solid fa-circle-check fs-5"></i><div><strong class="text-white">SOC 2 Type II certified.</strong><br><span class="text-gray-op">Enterprise-grade security from day one.</span></div></li>
+          <li><i class="fa-solid fa-circle-check fs-5"></i><div><strong class="text-white">Migrate in under a week.</strong><br><span class="text-gray-op">Guided import tools for your existing data.</span></div></li>
+        </ul>
+        <div class="row mt-4">
+          <div class="col-4 counter-box"><h3><span data-count="98" data-suffix="%">0</span></h3><p class="mb-0 small">Retention</p></div>
+          <div class="col-4 counter-box"><h3><span data-count="4.9" data-suffix="/5">0</span></h3><p class="mb-0 small">Avg rating</p></div>
+          <div class="col-4 counter-box"><h3><span data-count="24" data-suffix="/7">0</span></h3><p class="mb-0 small">Support</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DASHBOARD PREVIEW ================= -->
+<section>
+  <div class="container text-center">
+    <span class="eyebrow">See it in action</span>
+    <h2 class="section-title">A dashboard that gets out of your way</h2>
+    <p class="section-sub mx-auto mb-5">Every workspace ships with a live overview of revenue, usage and open tickets.</p>
+    <div class="laptop-mock mx-auto" style="max-width:900px" data-aos="zoom-in">
+      <div class="laptop-frame">
+        <div class="screen p-4">
+          <div class="row g-3 text-start">
+            <div class="col-md-4"><div class="glass-card dash-widget"><span class="label">Revenue</span><div class="value">$84.2K</div><span class="trend up"><i class="fa-solid fa-arrow-trend-up"></i> 12.4%</span></div></div>
+            <div class="col-md-4"><div class="glass-card dash-widget"><span class="label">Active Users</span><div class="value">12,940</div><span class="trend up"><i class="fa-solid fa-arrow-trend-up"></i> 8.1%</span></div></div>
+            <div class="col-md-4"><div class="glass-card dash-widget"><span class="label">Churn</span><div class="value">1.2%</div><span class="trend down"><i class="fa-solid fa-arrow-trend-down"></i> 0.3%</span></div></div>
+            <div class="col-12">
+              <div class="glass-card p-3">
+                <svg viewBox="0 0 800 160" width="100%">
+                  <polyline points="0,120 80,100 160,110 240,70 320,90 400,50 480,65 560,30 640,45 720,20 800,35" fill="none" stroke="#00D2FF" stroke-width="3"/>
+                  <polyline points="0,120 80,100 160,110 240,70 320,90 400,50 480,65 560,30 640,45 720,20 800,35 800,160 0,160" fill="url(#gradArea)" opacity=".25" stroke="none"/>
+                  <defs><linearGradient id="gradArea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#00D2FF"/><stop offset="1" stop-color="transparent"/></linearGradient></defs>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURES (12) ================= -->
+<section class="section-dark">
+  <div class="container">
+    <div class="text-center mx-auto mb-5" style="max-width:640px" data-aos="fade-up">
+      <span class="eyebrow">Features</span>
+      <h2 class="section-title">Everything included, nothing bolted on</h2>
+    </div>
+    <div class="row g-4">
+      <!-- 12 feature cards -->
+      <div class="col-md-6 col-lg-3" data-aos="fade-up">
+        <div class="glass-card feature-card"><div class="icon-box"><img src="assets/images/feat_security.webp" alt="Advanced Security" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;"></div><h5>Advanced Security</h5><p class="small mb-0">Role-based access and audit logs.</p></div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="50">
+        <div class="glass-card feature-card"><div class="icon-box"><img src="assets/images/feat_deploys.webp" alt="Instant Deploys" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;"></div><h5>Instant Deploys</h5><p class="small mb-0">Push to production in seconds.</p></div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card feature-card"><div class="icon-box"><img src="assets/images/feat_workspaces.webp" alt="Workspaces" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;"></div><h5>Workspaces</h5><p class="small mb-0">Separate environments per team.</p></div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="150">
+        <div class="glass-card feature-card"><div class="icon-box"><img src="assets/images/feat_alerts.webp" alt="Smart Alerts" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;"></div><h5>Smart Alerts</h5><p class="small mb-0">Get notified before things break.</p></div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="fade-up">
+        <div class="glass-card feature-card"><div class="icon-box"><img src="assets/images/feat_database.webp" alt="Managed Database" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;"></div><h5>Managed Database</h5><p class="small mb-0">Automatic backups and scaling.</p></div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="50">
+        <div class="glass-card feature-card"><div class="icon-box"><img src="assets/images/feat_ai.webp" alt="AI Assistant" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;"></div><h5>AI Assistant</h5><p class="small mb-0">Ask questions of your own data.</p></div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card feature-card"><div class="icon-box"><img src="assets/images/feat_api.webp" alt="Developer API" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;"></div><h5>Developer API</h5><p class="small mb-0">Typed SDKs for every language.</p></div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="150">
+        <div class="glass-card feature-card"><div class="icon-box"><img src="assets/images/feat_roles.webp" alt="Team Roles" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;"></div><h5>Team Roles</h5><p class="small mb-0">Granular permissions per member.</p></div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="fade-up">
+        <div class="glass-card feature-card"><div class="icon-box"><img src="assets/images/feat_billing.webp" alt="Automated Billing" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;"></div><h5>Automated Billing</h5><p class="small mb-0">Usage-based invoices, on time.</p></div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="50">
+        <div class="glass-card feature-card"><div class="icon-box"><img src="assets/images/feat_cdn.webp" alt="Global CDN" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;"></div><h5>Global CDN</h5><p class="small mb-0">Fast delivery on every continent.</p></div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card feature-card"><div class="icon-box"><img src="assets/images/feat_support.webp" alt="24/7 Support" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;"></div><h5>24/7 Support</h5><p class="small mb-0">Real humans, average reply 4 min.</p></div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="150">
+        <div class="glass-card feature-card"><div class="icon-box"><img src="assets/images/feat_sync.webp" alt="Two-Way Sync" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;"></div><h5>Two-Way Sync</h5><p class="small mb-0">Keep external tools up to date.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VIDEO SECTION ================= -->
+<section id="video" class="bg-glow text-center">
+  <div class="container position-relative">
+    <span class="eyebrow">Product tour</span>
+    <h2 class="section-title mb-4">Watch Stackly in two minutes</h2>
+    <div class="glass-card mx-auto position-relative" style="max-width:1100px;aspect-ratio:16/7;overflow:hidden;" data-aos="zoom-in">
+      <video controls playsinline preload="metadata" style="width:100%; height:100%; object-fit:cover; display:block;">
+        <source src="assets/video/i_want_Saas_startup_company_ab.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WORKFLOW ================= -->
+<section class="section-dark">
+  <div class="container">
+    <div class="text-center mx-auto mb-5" style="max-width:640px" data-aos="fade-up">
+      <span class="eyebrow">Getting started</span>
+      <h2 class="section-title">Live in five steps</h2>
+    </div>
+    <div class="row">
+      <div class="col-6 col-lg" data-aos="fade-up"><div class="workflow-step"><div class="workflow-line d-none d-lg-block"></div><div class="step-num">1</div><h6>Create Account</h6></div></div>
+      <div class="col-6 col-lg" data-aos="fade-up" data-aos-delay="50"><div class="workflow-step"><div class="workflow-line d-none d-lg-block"></div><div class="step-num">2</div><h6>Choose Plan</h6></div></div>
+      <div class="col-6 col-lg" data-aos="fade-up" data-aos-delay="100"><div class="workflow-step"><div class="workflow-line d-none d-lg-block"></div><div class="step-num">3</div><h6>Setup Workspace</h6></div></div>
+      <div class="col-6 col-lg" data-aos="fade-up" data-aos-delay="150"><div class="workflow-step"><div class="workflow-line d-none d-lg-block"></div><div class="step-num">4</div><h6>Invite Team</h6></div></div>
+      <div class="col-6 col-lg" data-aos="fade-up" data-aos-delay="200"><div class="workflow-step"><div class="step-num">5</div><h6>Launch</h6></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section>
+  <div class="container">
+    <div class="text-center mx-auto mb-5" style="max-width:640px" data-aos="fade-up">
+      <span class="eyebrow">Testimonials</span>
+      <h2 class="section-title">Teams ship faster with Stackly</h2>
+    </div>
+    <div class="swiper testimonial-swiper" data-aos="fade-up">
+      <div class="swiper-wrapper pb-5">
+        <div class="swiper-slide">
+          <div class="glass-card testimonial-card h-100">
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p>"We replaced four tools with Stackly in a single sprint. Onboarding was the smoothest migration our team has done."</p>
+            <div class="d-flex align-items-center gap-3 mt-3">
+              <img src="assets/images/priya_nair.webp" alt="Priya Nair" class="rounded-circle" style="width:48px;height:48px;object-fit:cover;">
+              <div><strong class="text-white d-block">Priya Nair</strong><span class="small">Ops Lead, Halcyon</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="glass-card testimonial-card h-100">
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p>"The API is the best-documented one we've integrated all year. Support answered a tricky webhook question in minutes."</p>
+            <div class="d-flex align-items-center gap-3 mt-3">
+              <img src="assets/images/marcus_webb.webp" alt="Marcus Webb" class="rounded-circle" style="width:48px;height:48px;object-fit:cover;">
+              <div><strong class="text-white d-block">Marcus Webb</strong><span class="small">CTO, Vertex Labs</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="glass-card testimonial-card h-100">
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+            <p>"Our support ticket volume dropped 30% after we automated routing with Stackly's workflow builder."</p>
+            <div class="d-flex align-items-center gap-3 mt-3">
+              <img src="assets/images/elena_cruz.webp" alt="Elena Cruz" class="rounded-circle" style="width:48px;height:48px;object-fit:cover;">
+              <div><strong class="text-white d-block">Elena Cruz</strong><span class="small">Founder, Orbital</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRICING ================= -->
+<section class="section-dark" id="pricing-preview">
+  <div class="container">
+    <div class="text-center mx-auto mb-5" style="max-width:640px" data-aos="fade-up">
+      <span class="eyebrow">Pricing</span>
+      <h2 class="section-title">Plans that grow with your team</h2>
+      <div class="pricing-toggle mt-4">
+        <span class="small">Monthly</span>
+        <div class="form-check form-switch mb-0">
+          <input class="form-check-input" type="checkbox" role="switch" id="pricingSwitch">
+        </div>
+        <span class="small">Yearly <span class="text-gradient fw-semibold">(save 20%)</span></span>
+      </div>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-6 col-lg-4" data-aos="fade-up">
+        <div class="glass-card pricing-card">
+          <h5>Starter</h5>
+          <p class="small">For solo builders getting started.</p>
+          <div class="price-amount">$<span data-monthly="19" data-yearly="15">19</span><span class="price-period">/month</span></div>
+          <a href="404.html" class="btn btn-outline-glass w-100">Choose Starter</a>
+          <ul>
+            <li><i class="fa-solid fa-check"></i> 1 workspace</li>
+            <li><i class="fa-solid fa-check"></i> 5 team members</li>
+            <li><i class="fa-solid fa-check"></i> 10 integrations</li>
+            <li><i class="fa-solid fa-check"></i> Email support</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card pricing-card popular">
+          <span class="badge-popular">Most Popular</span>
+          <h5>Professional</h5>
+          <p class="small">For growing teams that need scale.</p>
+          <div class="price-amount">$<span data-monthly="49" data-yearly="39">49</span><span class="price-period">/month</span></div>
+          <a href="404.html" class="btn btn-gradient w-100">Choose Professional</a>
+          <ul>
+            <li><i class="fa-solid fa-check"></i> 5 workspaces</li>
+            <li><i class="fa-solid fa-check"></i> 25 team members</li>
+            <li><i class="fa-solid fa-check"></i> Unlimited integrations</li>
+            <li><i class="fa-solid fa-check"></i> Priority support</li>
+            <li><i class="fa-solid fa-check"></i> Advanced analytics</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="glass-card pricing-card">
+          <h5>Enterprise</h5>
+          <p class="small">For organizations with custom needs.</p>
+          <div class="price-amount">Custom</div>
+          <a href="404.html" class="btn btn-outline-glass w-100">Contact Sales</a>
+          <ul>
+            <li><i class="fa-solid fa-check"></i> Unlimited workspaces</li>
+            <li><i class="fa-solid fa-check"></i> Unlimited members</li>
+            <li><i class="fa-solid fa-check"></i> SSO & SAML</li>
+            <li><i class="fa-solid fa-check"></i> Dedicated account manager</li>
+            <li><i class="fa-solid fa-check"></i> Custom SLA</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-4" data-aos="fade-up">
+        <span class="eyebrow">FAQ</span>
+        <h2 class="section-title">Questions, answered</h2>
+        <p class="section-sub">Can't find what you're looking for? <a href="404.html" class="text-gradient fw-semibold">Talk to us</a>.</p>
+      </div>
+      <div class="col-lg-8" data-aos="fade-up" data-aos-delay="100">
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">Can I switch plans later?</button></h2>
+            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body">Yes — upgrade or downgrade anytime from your billing settings. Changes apply on your next invoice, prorated to the day.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">Is there a free trial?</button></h2>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Every plan includes a 14-day trial with full access, no credit card required to start.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">How does billing work?</button></h2>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">We bill monthly or yearly per workspace. Usage-based add-ons like extra storage appear as line items on the same invoice.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">Can I self-host Stackly?</button></h2>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Enterprise customers can run Stackly in a private cloud or on-prem. Contact sales for architecture requirements.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">What happens to my data if I cancel?</button></h2>
+            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Your data stays exportable for 30 days after cancellation. After that it's permanently deleted from our systems.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BLOG ================= -->
+<section class="section-dark">
+  <div class="container">
+    <div class="text-center mx-auto mb-5" style="max-width:640px" data-aos="fade-up">
+      <span class="eyebrow">From the blog</span>
+      <h2 class="section-title">Latest from the team</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="fade-up">
+        <div class="glass-card blog-card h-100">
+          <img src="assets/images/blog1.webp" alt="Five automations blog cover" class="img-fluid w-100" style="height: 210px; object-fit: cover;">
+          <div class="blog-body">
+            <div class="blog-meta"><span><i class="fa-regular fa-calendar"></i> Jun 18, 2026</span><span><i class="fa-regular fa-folder"></i> Product</span></div>
+            <h5>Five automations that save our customers 10 hours a week</h5>
+            <a href="404.html" class="arrow-link">Read more <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card blog-card h-100">
+          <img src="assets/images/blog2.webp" alt="Cut API latency blog cover" class="img-fluid w-100" style="height: 210px; object-fit: cover;">
+          <div class="blog-body">
+            <div class="blog-meta"><span><i class="fa-regular fa-calendar"></i> Jun 09, 2026</span><span><i class="fa-regular fa-folder"></i> Engineering</span></div>
+            <h5>How we cut API latency by 40% with edge caching</h5>
+            <a href="404.html" class="arrow-link">Read more <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="glass-card blog-card h-100">
+          <img src="assets/images/blog3.webp" alt="Spreadsheet migration blog cover" class="img-fluid w-100" style="height: 210px; object-fit: cover;">
+          <div class="blog-body">
+            <div class="blog-meta"><span><i class="fa-regular fa-calendar"></i> May 28, 2026</span><span><i class="fa-regular fa-folder"></i> Guides</span></div>
+            <h5>A practical guide to migrating off spreadsheets</h5>
+            <a href="404.html" class="arrow-link">Read more <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+<section class="newsletter-section">
+  <div class="container">
+    <div class="newsletter-wrap">
+      <div class="newsletter-content">
+        <h2 class="newsletter-heading">Newsletter</h2>
+        <p class="newsletter-desc">Subscribe to our newsletter to keep up to date on our marketing, website, design services, and tips.</p>
+        <form class="newsletter-form" data-fake-submit>
+          <input type="email" class="newsletter-input" placeholder="Enter email" required>
+          <button type="submit" class="newsletter-btn">SUBMIT</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <a class="navbar-brand d-inline-block mb-3" href="index.html">
+          <img src="stackly_.webp" alt="Stackly Logo" style="height:38px; width:auto;">
+        </a>
+        <p class="small">The connected workspace for hosting, CRM, automation and analytics Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium harum itaque aperiam, praesentium dolores commodi suscipit. Perferendis reiciendis quo itaque maxime inventore officia nemo repellat, magnam eum vero similique ipsam?.</p>
+        <div class="mt-3">
+          <a href="404.html" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="404.html" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="404.html" class="social-icon"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2 offset-lg-1">
+        <h6>Quick Links</h6>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Contact</h6>
+        <ul class="footer-contact-list">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>2118 Thornridge Cir, New York.</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <span>+088-436-258-001</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <span>Example@gmail.com</span>
+          </li>
+          <li>
+            <i class="fa-regular fa-clock"></i>
+            <span>Mon - Fri: 9 AM - 6 PM</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-headset"></i>
+            <span>Support: +088-436-258-002</span>
+          </li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Newsletter</h6>
+        <form class="footer-newsletter-form" data-fake-submit>
+          <input type="email" class="footer-newsletter-input" placeholder="Enter email" required>
+          <button type="submit" class="footer-newsletter-btn">SUBMIT</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <span>© 2026 Stackly, Inc. All rights reserved.</span>
+      <span>Made for teams who ship.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="assets/js/hero3d.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
